@@ -55,7 +55,7 @@ QUESTIONS = [
 def build_answers(raw: dict, lang: str) -> list[dict]:
     """Turn form values into record-ready answers (codes + English labels)."""
     out = []
-    for q in QUESTIONS:
+    for q in QUESTIONS: 
         v = raw.get(q["id"])
         if q["type"] == "text":
             v = (v or "").strip()
