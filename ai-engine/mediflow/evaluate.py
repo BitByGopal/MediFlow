@@ -32,7 +32,7 @@ def iou(a, b) -> float:
 
 
 def _norm(s: str) -> str:
-    return " ".join(s.split()) 
+    return " ".join(s.split())  
 
 
 def _num_eq(a, b) -> bool:
