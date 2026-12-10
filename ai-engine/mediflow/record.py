@@ -34,7 +34,7 @@ class PatientRecord:
     def add_document(self, doc: dict, image_path: str | None = None):
         meta = {k: v for k, v in doc.items() if k not in ("items", "ocr_text")}
         meta["image_path"] = image_path
-        self.documents[doc["doc_id"]] = meta
+        self.documents[doc["doc_id"]] = meta 
         self.items.extend(doc["items"])
         self._log("system", "document_ingested", doc["doc_id"], f"{len(doc['items'])} items")
 
