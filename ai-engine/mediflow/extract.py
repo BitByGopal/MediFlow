@@ -8,7 +8,7 @@ any failed check marks the item `needs_review` instead of silently "fixing" it.
 Nothing here interprets results clinically. The H/L flag is copied from the
 report as printed; it is never computed by MediFlow.
 """
-from __future__ import annotations 
+from __future__ import annotations  
 
 import re
 import uuid
