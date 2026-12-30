@@ -36,7 +36,7 @@
   "scan": {
     "documents": 61,
     "fields_in_ground_truth": 381,
-    "CER_mean": 0.0227,
+    "CER_mean": 0.0227, 
     "test_precision": 1.0,
     "test_recall": 1.0,
     "test_F1": 1.0,
