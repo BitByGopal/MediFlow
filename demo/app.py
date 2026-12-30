@@ -20,7 +20,7 @@ from mediflow.intake import QUESTIONS, LANGS, build_answers  # noqa: E402
 DATA = ROOT / "datasets" / "synthetic"
 RESULTS = ROOT / "results"
 UPLOADS = ROOT / "demo" / "_uploads"
-UPLOADS.mkdir(parents=True, exist_ok=True)
+UPLOADS.mkdir(parents=True, exist_ok=True) 
 from mediflow.ocr import TESSERACT_PATH  # noqa: E402
 if not TESSERACT_PATH:
     st.error("Tesseract OCR is not installed. Install it from "
