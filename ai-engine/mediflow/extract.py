@@ -21,7 +21,7 @@ from .catalog import ALIASES, TESTS, UNITS
 from .ocr import OCRResult, reread_region, run_ocr
 
 NUM_RE = re.compile(r"^[<>]?\d+(?:[.,]\d+)?$")
-FLAG_RE = re.compile(r"^\(?([HL])\)?$")
+FLAG_RE = re.compile(r"^\(?([HL])\)?$") 
 MONTHS = {m: i + 1 for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
 DATE_PATTERNS = [
