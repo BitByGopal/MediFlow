@@ -26,7 +26,7 @@ def _find_tesseract():
     for p in (r"C:\Program Files\Tesseract-OCR\tesseract.exe",
               r"C:\Program Files (x86)\Tesseract-OCR\tesseract.exe",
               os.path.expandvars(r"%LOCALAPPDATA%\Programs\Tesseract-OCR\tesseract.exe")):
-        if os.path.exists(p):
+        if os.path.exists(p): 
             return p
     return None
 
